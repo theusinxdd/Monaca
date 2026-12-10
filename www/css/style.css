@@ -1,0 +1,13 @@
+
+body {
+  max-width: 420px;
+  margin: 0 auto;
+  padding: 16px;
+}
+
+#resultado {
+  border: 1px solid #000;
+  padding: 12px;
+  color: rgb(210, 30, 75);
+}
+
